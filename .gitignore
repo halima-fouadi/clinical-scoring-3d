@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.log
+.streamlit/secrets.toml
+*.json
+.drive_cache/
+.speech_models/
+results/
+cases/
+deploy_upload/
+clinical_review_3d_coordinator/
+answer_key.csv
